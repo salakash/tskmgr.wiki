@@ -140,3 +140,8 @@ Key Components:
         Leveraging AWS-managed services ensures 99.9% uptime and reliability.
 
 <img width="577" alt="image" src="https://github.com/user-attachments/assets/6ba68b4b-452c-4b5c-9d19-b85ea4c7e725" />
+
+## Backend Architecture
+
+<img width="830" alt="image" src="https://github.com/user-attachments/assets/5a819432-e87d-4db9-97a3-49b0308ebc6a" />
+
